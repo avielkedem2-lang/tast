@@ -1,7 +1,8 @@
 import rl from "readline-sync"
 
 
-const  name = rl.question("are you momo: ")
+const  nameMomo = rl.question("are you momo: ")
+const  nameNisim = rl.question("are you nisim: ")
 console.log(`hello ${name}`);
 
 
